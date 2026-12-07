@@ -24,7 +24,7 @@ These are client and employer apps. Their source code is private.
 | Project | What it shows |
 |---|---|
 | [TaskManagementApp](https://github.com/sourav123-4/TaskManagementApp) | Offline-first React Native app: Firebase Auth, local SQLite, two-way sync, theme switching |
-| [Daily Hisab mobile](https://github.com/sourav123-4/dailyhisab_mobile) + [desktop](https://github.com/sourav123-4/hisab-desktop-app) | Personal finance tracker on mobile (React Native, Firebase) and desktop (Electron, Vite, Chart.js) |
+| [Wellth / Daily Hisab mobile](https://github.com/sourav123-4/dailyhisab_mobile) + [desktop](https://github.com/sourav123-4/hisab-desktop-app) | Finance and fitness tracker: Expo app with Firebase sync, app lock and an AI coach; desktop version in Electron, Vite and Chart.js |
 | [Fundly](https://github.com/sourav123-4/MutualFundApp) | Browse Indian mutual fund schemes and NAV history using the public MFapi.in API |
 | [ChatApp](https://github.com/sourav123-4/chat_New) + [backend](https://github.com/sourav123-4/chat_new_backend) | Real-time chat: React Native client, Node.js/Express/Socket.IO API with JWT auth |
 | [ExpenseFlow](https://github.com/sourav123-4/expensetracker) + [API](https://github.com/sourav123-4/expensetracker-backend) | Expense tracker app with its own backend |
